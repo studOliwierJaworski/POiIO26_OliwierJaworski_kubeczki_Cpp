@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/Users/oliwier/Documents/POiIO/Lab02zajęcia/cmake-build-debug",
+  "command": "/usr/bin/c++ -g -std=gnu++20 -arch arm64 -fcolor-diagnostics -o CMakeFiles/Lab02zajecia.dir/TSubstance.cpp.o -c /Users/oliwier/Documents/POiIO/Lab02zajęcia/TSubstance.cpp",
+  "file": "/Users/oliwier/Documents/POiIO/Lab02zajęcia/TSubstance.cpp",
+  "output": "/Users/oliwier/Documents/POiIO/Lab02zajęcia/cmake-build-debug/CMakeFiles/Lab02zajecia.dir/TSubstance.cpp.o"
+},
+{
+  "directory": "/Users/oliwier/Documents/POiIO/Lab02zajęcia/cmake-build-debug",
+  "command": "/usr/bin/c++ -g -std=gnu++20 -arch arm64 -fcolor-diagnostics -o CMakeFiles/Lab02zajecia.dir/TCup.cpp.o -c /Users/oliwier/Documents/POiIO/Lab02zajęcia/TCup.cpp",
+  "file": "/Users/oliwier/Documents/POiIO/Lab02zajęcia/TCup.cpp",
+  "output": "/Users/oliwier/Documents/POiIO/Lab02zajęcia/cmake-build-debug/CMakeFiles/Lab02zajecia.dir/TCup.cpp.o"
+},
+{
+  "directory": "/Users/oliwier/Documents/POiIO/Lab02zajęcia/cmake-build-debug",
+  "command": "/usr/bin/c++ -g -std=gnu++20 -arch arm64 -fcolor-diagnostics -o CMakeFiles/Lab02zajecia.dir/kubki.cpp.o -c /Users/oliwier/Documents/POiIO/Lab02zajęcia/kubki.cpp",
+  "file": "/Users/oliwier/Documents/POiIO/Lab02zajęcia/kubki.cpp",
+  "output": "/Users/oliwier/Documents/POiIO/Lab02zajęcia/cmake-build-debug/CMakeFiles/Lab02zajecia.dir/kubki.cpp.o"
+}
+]

@@ -1,0 +1,3 @@
+/Users/oliwier/Documents/POiIO/Lab02zajęcia/cmake-build-debug/CMakeFiles/Lab02zajecia.dir
+/Users/oliwier/Documents/POiIO/Lab02zajęcia/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/oliwier/Documents/POiIO/Lab02zajęcia/cmake-build-debug/CMakeFiles/rebuild_cache.dir
